@@ -22,6 +22,25 @@ __MACOSX/
 Thumbs.db
 
 # -------------------------
+# Windows-specific files
+# -------------------------
+#Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Windows shortcut files
+*.lnk
+
+# Visual Studio / VS Code
+.vs/
+
+# Python virtualenv scripts on Windows
+Scripts/
+
+# Windows Python cache
+*.pyc
+
+# -------------------------
 # Logs and runtime files
 # -------------------------
 *.log
